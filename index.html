@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Feedback Form</h2>
+
+    <input type="text" id="name" placeholder="Your Name *" required>
+
+    <input type="email" id="email" placeholder="Your Email *" required>
+
+    <textarea id="comments" placeholder="Comments (Optional)"></textarea>
+
+    <label>Rating *</label>
+    <div class="stars">
+        <span data-value="1">★</span>
+        <span data-value="2">★</span>
+        <span data-value="3">★</span>
+        <span data-value="4">★</span>
+        <span data-value="5">★</span>
+    </div>
+
+    <button id="submitBtn" onclick="submitFeedback()" disabled>Submit</button>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
